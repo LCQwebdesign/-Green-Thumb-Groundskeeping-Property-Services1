@@ -1,0 +1,695 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Green Thumb Groundskeeping & Property Services</title>
+  <meta name="description" content="Professional lawn care and property maintenance in Whitby and Durham Region." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- AI MANAGED COLOR PALETTE START -->
+<style>
+  :root {
+    --primary-color: #2B5E3A;
+    --primary-button-text-color: #FFFFFF;
+    --primary-button-hover-bg-color: #234D30;
+    --primary-button-hover-text-color: #FFFFFF;
+    --secondary-button-bg-color: #FFFFFF;
+    --secondary-button-text-color: #2B5E3A;
+    --secondary-button-hover-bg-color: #F4F4F4;
+    --secondary-button-hover-text-color: #234D30;
+    --accent-color: #3D7A4F;
+    --accent2-color: #5B8A68;
+    --accent3-color: #7BA085;
+    --accent4-color: #D4E2D7;
+    --dark-text-color: #1A1A1A;
+    --gray-text-color: #6B6B6B;
+    --light-text-color: #FFFFFF;
+    --dark-border-color: #2B5E3A;
+    --light-border-color: #E0E0E0;
+    --dark-background-color: #0F0F0F;
+    --light-background-color: #F7F9F8;
+    --medium-background-color: #EBF0EB;
+    --button-padding-x: 32px;
+    --button-padding-y: 14px;
+    --font-family-body: Inter;
+    --font-family-heading: Outfit;
+    --button-rounded-radius: 6px;
+  }
+</style>
+<!-- AI MANAGED COLOR PALETTE END -->
+  <style>
+    html { scroll-behavior: smooth; }
+    body { margin:0; font-family: var(--font-family-body), Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; background:#0F0F0F; }
+    img { max-width: 100%; }
+    [data-landingsite-mobile-menu] { overflow: hidden; transition: max-height 0.25s ease; }
+  </style>
+</head>
+<body>
+
+<header id="global-header" class="code-section sticky top-0 z-50 border-b border-[#1F251F]" style="background: linear-gradient(180deg, #0A0A0A 0%, #0F0F0F 100%);">
+  <div class="max-w-7xl mx-auto px-6 lg:px-8">
+    <div class="flex items-center justify-between h-16 lg:h-18">
+      <!-- Logo -->
+      <a href="#hero" class="flex items-center" data-logo="">
+        <img src="https://assets.ls-assets.com/uploads/f51b5ff3-5db7-45a3-901e-45fbb9c9408e/dd15c7d3-c551-4bce-bf2b-d583d0507ced.webp?w=480" alt="Green Thumb Groundskeeping logo" class="h-14 lg:h-16 w-auto">
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav class="hidden lg:flex items-center gap-8">
+        <a href="#hero" class="text-sm font-medium text-white hover:text-[var(--accent-color)] transition-colors">Home</a>
+        <a href="#services" class="text-sm font-medium text-gray-300 hover:text-[var(--accent-color)] transition-colors">Services</a>
+        <a href="#pricing" class="text-sm font-medium text-gray-300 hover:text-[var(--accent-color)] transition-colors">Pricing</a>
+        <a href="#reviews" class="text-sm font-medium text-gray-300 hover:text-[var(--accent-color)] transition-colors">Reviews</a>
+        <a href="#services" class="text-sm font-medium text-gray-300 hover:text-[var(--accent-color)] transition-colors">Gallery</a>
+      </nav>
+
+      <!-- CTA Buttons -->
+      <div class="hidden lg:flex items-center gap-3">
+        <a href="tel:9059247336" class="inline-flex items-center gap-2 px-5 py-2.5 bg-[var(--primary-color)] text-white text-sm font-semibold rounded-md hover:bg-[var(--primary-button-hover-bg-color)] transition-colors">
+          <i class="fa-solid fa-phone text-xs"></i>
+          Call Now
+        </a>
+        <a href="#contact" class="inline-flex items-center gap-2 px-5 py-2.5 bg-white text-black text-sm font-semibold rounded-md hover:bg-gray-100 transition-colors">
+          Get Quote
+        </a>
+      </div>
+
+      <!-- Mobile Menu Button -->
+      <button type="button" class="lg:hidden p-2 -mr-2 text-white hover:text-[var(--accent-color)]" data-landingsite-mobile-menu-toggle="" aria-label="Toggle menu">
+        <i class="fa-solid fa-bars text-xl"></i>
+      </button>
+    </div>
+  </div>
+
+  <!-- Mobile Menu -->
+  <div class="lg:hidden hidden bg-black border-t border-gray-800" data-landingsite-mobile-menu="">
+    <nav class="px-6 py-5 space-y-1">
+      <a href="#hero" class="block text-base font-medium text-white py-2">Home</a>
+      <a href="#services" class="block text-base font-medium text-gray-300 py-2">Services</a>
+      <a href="#pricing" class="block text-base font-medium text-gray-300 py-2">Pricing</a>
+      <a href="#reviews" class="block text-base font-medium text-gray-300 py-2">Reviews</a>
+      <a href="#services" class="block text-base font-medium text-gray-300 py-2">Gallery</a>
+      <a href="#contact" class="block text-base font-medium text-gray-300 py-2">Contact</a>
+      <div class="pt-4 pb-2 flex gap-3">
+        <a href="tel:9059247336" class="flex-1 flex items-center justify-center gap-2 px-4 py-2.5 bg-[var(--primary-color)] text-white text-sm font-semibold rounded-md">
+          <i class="fa-solid fa-phone"></i>
+          Call
+        </a>
+        <a href="#contact" class="flex-1 flex items-center justify-center gap-2 px-4 py-2.5 bg-white text-black text-sm font-semibold rounded-md">
+          Get Quote
+        </a>
+      </div>
+    </nav>
+  </div>
+</header>
+<section id="hero" class="code-section relative overflow-hidden" style="background: linear-gradient(165deg, #0F0F0F 0%, #1A251A 50%, #0F0F0F 100%);">
+  <!-- Subtle organic texture overlay -->
+  <div class="absolute inset-0 opacity-[0.03]" style="background-image: url('data:image/svg+xml,%3Csvg viewBox=%220 0 400 400%22 xmlns=%22http://www.w3.org/2000/svg%22%3E%3Cfilter id=%22noiseFilter%22%3E%3CfeTurbulence type=%22fractalNoise%22 baseFrequency=%220.9%22 numOctaves=%224%22 stitchTiles=%22stitch%22/%3E%3C/filter%3E%3Crect width=%22100%25%22 height=%22100%25%22 filter=%22url(%23noiseFilter)%22/%3E%3C/svg%3E');"></div>
+
+  <div class="max-w-7xl mx-auto px-6 lg:px-8 py-16 lg:py-24 relative z-10">
+    <div class="grid lg:grid-cols-2 gap-10 lg:gap-14 items-center">
+      <!-- Content -->
+      <div>
+        <h1 class="font-[var(--font-family-heading)] text-4xl sm:text-5xl lg:text-5xl font-semibold text-white leading-tight mb-5">
+          Professional <span class="text-[var(--accent-color)]">Lawn Care</span> in Whitby
+        </h1>
+        <p class="text-lg text-gray-400 mb-8 leading-relaxed">
+          Custom care, true craftsmanship, and dependable property maintenance for every lawn, every time.
+        </p>
+
+        <!-- CTA Buttons -->
+        <div class="flex flex-col sm:flex-row gap-4">
+          <a href="#contact" class="inline-flex items-center justify-center gap-2 px-7 py-3.5 bg-[var(--primary-color)] text-white font-medium rounded-md hover:bg-[var(--primary-button-hover-bg-color)] transition-colors">
+            Get Free Quote
+          </a>
+          <a href="tel:9059247336" class="inline-flex items-center justify-center gap-2 px-7 py-3.5 bg-transparent text-white font-medium rounded-md border border-gray-700 hover:border-[var(--primary-color)] hover:bg-white/[0.03] transition-colors">
+            <i class="fa-solid fa-phone"></i>
+            (905) 924-7336
+          </a>
+        </div>
+
+        <!-- Trust Indicators -->
+        <div class="flex flex-wrap items-center gap-6 mt-8 pt-6 border-t border-gray-800">
+          <div class="flex items-center gap-2">
+            <div class="flex">
+              <i class="fa-solid fa-star text-[var(--accent-color)] text-sm"></i>
+              <i class="fa-solid fa-star text-[var(--accent-color)] text-sm"></i>
+              <i class="fa-solid fa-star text-[var(--accent-color)] text-sm"></i>
+              <i class="fa-solid fa-star text-[var(--accent-color)] text-sm"></i>
+              <i class="fa-solid fa-star text-[var(--accent-color)] text-sm"></i>
+            </div>
+            <span class="text-gray-400 text-sm">5.0 Rating</span>
+          </div>
+          <div class="text-gray-400 text-sm">Whitby &amp; Durham Region</div>
+          <div class="text-[var(--accent-color)] font-medium text-sm">$60/hr</div>
+        </div>
+      </div>
+
+      <!-- Quote Form Card -->
+      <div class="bg-[#161616] rounded-2xl p-8 border border-[#2B5E3A]/30 relative overflow-hidden">
+        <!-- Decorative accent -->
+        <div class="absolute top-0 left-0 right-0 h-1" style="background: linear-gradient(90deg, var(--primary-color), var(--accent-color));"></div>
+
+        <h3 class="text-2xl lg:text-3xl font-semibold text-white mb-1">
+          Get Your <span class="text-[var(--primary-color)]">Free Quote</span>
+        </h3>
+        <p class="text-gray-500 text-sm mb-6">
+          Fill out the form and we'll get back to you within 24 hours.
+        </p>
+        <form data-landingsite-contact-form="" class="space-y-4">
+          <div>
+            <input type="text" name="name" placeholder="Your Name" required="" class="w-full px-4 py-3 bg-[#1E1E1E] border border-gray-700/50 rounded-md text-white placeholder-gray-500 focus:outline-none focus:border-[var(--primary-color)] transition-colors">
+          </div>
+          <div>
+            <input type="email" name="email" placeholder="Email Address" required="" class="w-full px-4 py-3 bg-[#1E1E1E] border border-gray-700/50 rounded-md text-white placeholder-gray-500 focus:outline-none focus:border-[var(--primary-color)] transition-colors">
+          </div>
+          <div>
+            <input type="tel" name="phone" placeholder="Phone Number" class="w-full px-4 py-3 bg-[#1E1E1E] border border-gray-700/50 rounded-md text-white placeholder-gray-500 focus:outline-none focus:border-[var(--primary-color)] transition-colors">
+          </div>
+          <div>
+            <select name="service" class="w-full px-4 py-3 bg-[#1E1E1E] border border-gray-700/50 rounded-md text-white focus:outline-none focus:border-[var(--primary-color)] transition-colors">
+              <option value="">Select Service</option>
+              <option value="lawn-mowing">Lawn Mowing</option>
+              <option value="edging">Edging</option>
+              <option value="trimming">Trimming</option>
+              <option value="hedge-trimming">Hedge &amp; Tree Trimming</option>
+              <option value="seasonal-cleanup">Seasonal Clean-Up</option>
+              <option value="other">Other</option>
+            </select>
+          </div>
+          <div>
+            <textarea name="message" rows="3" placeholder="Tell us about your lawn care needs..." class="w-full px-4 py-3 bg-[#1E1E1E] border border-gray-700/50 rounded-md text-white placeholder-gray-500 focus:outline-none focus:border-[var(--primary-color)] transition-colors resize-none"></textarea>
+          </div>
+          <button type="submit" class="w-full py-3.5 bg-[var(--primary-color)] text-white font-semibold rounded-lg hover:bg-[var(--primary-button-hover-bg-color)] transition-colors shadow-lg shadow-[var(--primary-color)]/20">
+            Submit Request
+          </button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="trust-values" class="code-section relative overflow-hidden py-16 lg:py-20" style="background: linear-gradient(180deg, #2B5E3A 0%, #234D30 100%);">
+  <!-- Subtle organic texture overlay -->
+  <div class="absolute inset-0 opacity-[0.04]" style="background-image: url('data:image/svg+xml,%3Csvg viewBox=%220 0 400 400%22 xmlns=%22http://www.w3.org/2000/svg%22%3E%3Cfilter id=%22noiseFilter%22%3E%3CfeTurbulence type=%22fractalNoise%22 baseFrequency=%220.8%22 numOctaves=%224%22 stitchTiles=%22stitch%22/%3E%3C/filter%3E%3Crect width=%22100%25%22 height=%22100%25%22 filter=%22url(%23noiseFilter)%22/%3E%3C/svg%3E');"></div>
+
+  <div class="max-w-7xl mx-auto px-6 lg:px-8 relative z-10">
+    <!-- Section Header -->
+    <div class="max-w-2xl mx-auto text-center mb-12">
+      <h2 class="font-[var(--font-family-heading)] text-3xl lg:text-4xl font-semibold text-white mb-4">
+        Why Choose Green Thumb
+      </h2>
+      <p class="text-lg text-white/75">
+        Dedicated to quality, honesty, and results for every customer.
+      </p>
+    </div>
+
+    <!-- Value Cards -->
+    <div class="grid md:grid-cols-3 gap-6">
+      <!-- Commitment -->
+      <div class="bg-white/[0.08] backdrop-blur-sm rounded-xl p-8 text-center border border-white/[0.08]">
+        <div class="w-14 h-14 bg-white rounded-full flex items-center justify-center mx-auto mb-5">
+          <i class="fa-solid fa-check text-[var(--primary-color)] text-xl"></i>
+        </div>
+        <h3 class="text-lg font-medium text-white mb-3">Committed to Quality</h3>
+        <p class="text-white/65 leading-relaxed">
+          We treat every property with care and attention, delivering consistent results you can count on.
+        </p>
+      </div>
+
+      <!-- Integrity -->
+      <div class="bg-white/[0.08] backdrop-blur-sm rounded-xl p-8 text-center border border-white/[0.08]">
+        <div class="w-14 h-14 bg-white rounded-full flex items-center justify-center mx-auto mb-5">
+          <i class="fa-solid fa-shield-check text-[var(--primary-color)] text-xl"></i>
+        </div>
+        <h3 class="text-lg font-medium text-white mb-3">Honest &amp; Transparent</h3>
+        <p class="text-white/65 leading-relaxed">
+          No shortcuts, no surprises. We deliver exactly what we promise at fair, upfront pricing.
+        </p>
+      </div>
+
+      <!-- Solutions -->
+      <div class="bg-white/[0.08] backdrop-blur-sm rounded-xl p-8 text-center border border-white/[0.08]">
+        <div class="w-14 h-14 bg-white rounded-full flex items-center justify-center mx-auto mb-5">
+          <i class="fa-solid fa-leaf text-[var(--primary-color)] text-xl"></i>
+        </div>
+        <h3 class="text-lg font-medium text-white mb-3">Smart Lawn Solutions</h3>
+        <p class="text-white/65 leading-relaxed">
+          Expert care for a greener, healthier lawn. We handle the work so you can enjoy your outdoor space.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="services" class="code-section py-16 lg:py-20" style="background: linear-gradient(180deg, #0F0F0F 0%, #131A13 100%);">
+  <div class="max-w-7xl mx-auto px-6 lg:px-8">
+    <!-- Section Header -->
+    <div class="max-w-2xl mx-auto text-center mb-10">
+      <h2 class="font-[var(--font-family-heading)] text-3xl lg:text-4xl font-semibold text-white mb-4">
+        Our Services
+      </h2>
+      <p class="text-lg text-gray-500">
+        Complete lawn care and property maintenance to keep your outdoor space looking its best.
+      </p>
+    </div>
+  </div>
+
+  <!-- Services Carousel -->
+  <div class="relative overflow-hidden">
+    <div class="flex transition-transform duration-500 ease-in-out" data-services-carousel="">
+      <!-- Lawn Maintenance -->
+      <div class="flex-shrink-0 w-72 md:w-80 px-3">
+        <div class="bg-[#181C18] rounded-xl p-6 border border-[#2A2F2A] h-full transition-all duration-300 hover:border-[var(--primary-color)] hover:shadow-lg hover:shadow-[var(--primary-color)]/10">
+          <div class="w-12 h-12 bg-[var(--primary-color)] rounded-lg flex items-center justify-center mb-5">
+            <i class="fa-solid fa-seedling text-white text-lg"></i>
+          </div>
+          <h3 class="text-lg font-medium text-white mb-2">Lawn Maintenance</h3>
+          <p class="text-gray-500 text-sm">Regular mowing and upkeep to keep your lawn healthy.</p>
+        </div>
+      </div>
+
+      <!-- Edging -->
+      <div class="flex-shrink-0 w-72 md:w-80 px-3">
+        <div class="bg-[#181C18] rounded-xl p-6 border border-[#2A2F2A] h-full transition-all duration-300 hover:border-[var(--primary-color)] hover:shadow-lg hover:shadow-[var(--primary-color)]/10">
+          <div class="w-12 h-12 bg-[var(--primary-color)] rounded-lg flex items-center justify-center mb-5">
+            <i class="fa-solid fa-ruler-combined text-white text-lg"></i>
+          </div>
+          <h3 class="text-lg font-medium text-white mb-2">Edging</h3>
+          <p class="text-gray-500 text-sm">Clean, precise edges for walkways and driveways.</p>
+        </div>
+      </div>
+
+      <!-- Trimming -->
+      <div class="flex-shrink-0 w-72 md:w-80 px-3">
+        <div class="bg-[#181C18] rounded-xl p-6 border border-[#2A2F2A] h-full transition-all duration-300 hover:border-[var(--primary-color)] hover:shadow-lg hover:shadow-[var(--primary-color)]/10">
+          <div class="w-12 h-12 bg-[var(--primary-color)] rounded-lg flex items-center justify-center mb-5">
+            <i class="fa-solid fa-scissors text-white text-lg"></i>
+          </div>
+          <h3 class="text-lg font-medium text-white mb-2">Trimming</h3>
+          <p class="text-gray-500 text-sm">Expert trimming for neat, manicured results.</p>
+        </div>
+      </div>
+
+      <!-- Hedge & Tree Trimming -->
+      <div class="flex-shrink-0 w-72 md:w-80 px-3">
+        <div class="bg-[#181C18] rounded-xl p-6 border border-[#2A2F2A] h-full transition-all duration-300 hover:border-[var(--primary-color)] hover:shadow-lg hover:shadow-[var(--primary-color)]/10">
+          <div class="w-12 h-12 bg-[var(--primary-color)] rounded-lg flex items-center justify-center mb-5">
+            <i class="fa-solid fa-tree text-white text-lg"></i>
+          </div>
+          <h3 class="text-lg font-medium text-white mb-2">Hedge &amp; Tree Trimming</h3>
+          <p class="text-gray-500 text-sm">Shape and maintain hedges and small trees.</p>
+        </div>
+      </div>
+
+      <!-- Weed Removal -->
+      <div class="flex-shrink-0 w-72 md:w-80 px-3">
+        <div class="bg-[#181C18] rounded-xl p-6 border border-[#2A2F2A] h-full transition-all duration-300 hover:border-[var(--primary-color)] hover:shadow-lg hover:shadow-[var(--primary-color)]/10">
+          <div class="w-12 h-12 bg-[var(--primary-color)] rounded-lg flex items-center justify-center mb-5">
+            <i class="fa-solid fa-ban text-white text-lg"></i>
+          </div>
+          <h3 class="text-lg font-medium text-white mb-2">Weed Removal</h3>
+          <p class="text-gray-500 text-sm">Remove weeds to keep your lawn pristine.</p>
+        </div>
+      </div>
+
+      <!-- Yard Waste Removal -->
+      <div class="flex-shrink-0 w-72 md:w-80 px-3">
+        <div class="bg-[#181C18] rounded-xl p-6 border border-[#2A2F2A] h-full transition-all duration-300 hover:border-[var(--primary-color)] hover:shadow-lg hover:shadow-[var(--primary-color)]/10">
+          <div class="w-12 h-12 bg-[var(--primary-color)] rounded-lg flex items-center justify-center mb-5">
+            <i class="fa-solid fa-truck text-white text-lg"></i>
+          </div>
+          <h3 class="text-lg font-medium text-white mb-2">Yard Waste Removal</h3>
+          <p class="text-gray-500 text-sm">Clean up and haul away all debris.</p>
+        </div>
+      </div>
+
+      <!-- Seasonal Clean-Ups -->
+      <div class="flex-shrink-0 w-72 md:w-80 px-3">
+        <div class="bg-[#181C18] rounded-xl p-6 border border-[#2A2F2A] h-full transition-all duration-300 hover:border-[var(--primary-color)] hover:shadow-lg hover:shadow-[var(--primary-color)]/10">
+          <div class="w-12 h-12 bg-[var(--primary-color)] rounded-lg flex items-center justify-center mb-5">
+            <i class="fa-solid fa-calendar-check text-white text-lg"></i>
+          </div>
+          <h3 class="text-lg font-medium text-white mb-2">Seasonal Clean-Ups</h3>
+          <p class="text-gray-500 text-sm">Spring and fall clean-ups for your yard.</p>
+        </div>
+      </div>
+
+      <!-- Top Soil Delivery -->
+      <div class="flex-shrink-0 w-72 md:w-80 px-3">
+        <div class="bg-[#181C18] rounded-xl p-6 border border-[#2A2F2A] h-full transition-all duration-300 hover:border-[var(--primary-color)] hover:shadow-lg hover:shadow-[var(--primary-color)]/10">
+          <div class="w-12 h-12 bg-[var(--primary-color)] rounded-lg flex items-center justify-center mb-5">
+            <i class="fa-solid fa-mountain text-white text-lg"></i>
+          </div>
+          <h3 class="text-lg font-medium text-white mb-2">Top Soil Delivery</h3>
+          <p class="text-gray-500 text-sm">Premium top soil delivered to your property.</p>
+        </div>
+      </div>
+
+      <!-- Pressure Washing -->
+      <div class="flex-shrink-0 w-72 md:w-80 px-3">
+        <div class="bg-[#181C18] rounded-xl p-6 border border-[#2A2F2A] h-full transition-all duration-300 hover:border-[var(--primary-color)] hover:shadow-lg hover:shadow-[var(--primary-color)]/10">
+          <div class="w-12 h-12 bg-[var(--primary-color)] rounded-lg flex items-center justify-center mb-5">
+            <i class="fa-solid fa-spray-can text-white text-lg"></i>
+          </div>
+          <h3 class="text-lg font-medium text-white mb-2">Pressure Washing</h3>
+          <p class="text-gray-500 text-sm">Driveways, decks, and patios washed clean.</p>
+        </div>
+      </div>
+
+      <!-- Customized Plans -->
+      <div class="flex-shrink-0 w-72 md:w-80 px-3">
+        <div class="bg-[#181C18] rounded-xl p-6 border border-[#2A2F2A] h-full transition-all duration-300 hover:border-[var(--primary-color)] hover:shadow-lg hover:shadow-[var(--primary-color)]/10">
+          <div class="w-12 h-12 bg-[var(--primary-color)] rounded-lg flex items-center justify-center mb-5">
+            <i class="fa-solid fa-clipboard-list text-white text-lg"></i>
+          </div>
+          <h3 class="text-lg font-medium text-white mb-2">Customized Plans</h3>
+          <p class="text-gray-500 text-sm">Tailored care programs for your specific needs.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Navigation Buttons -->
+    <button type="button" class="absolute left-4 top-1/2 -translate-y-1/2 w-10 h-10 bg-[#181C18] border border-[#2A2F2A] rounded-full flex items-center justify-center text-gray-400 hover:text-white hover:border-[var(--primary-color)] hover:bg-[var(--primary-color)] transition-all duration-300" data-services-carousel-prev="">
+      <i class="fa-solid fa-chevron-left"></i>
+    </button>
+    <button type="button" class="absolute right-4 top-1/2 -translate-y-1/2 w-10 h-10 bg-[#181C18] border border-[#2A2F2A] rounded-full flex items-center justify-center text-gray-400 hover:text-white hover:border-[var(--primary-color)] hover:bg-[var(--primary-color)] transition-all duration-300" data-services-carousel-next="">
+      <i class="fa-solid fa-chevron-right"></i>
+    </button>
+  </div>
+
+  <!-- CTA -->
+  <div class="max-w-7xl mx-auto px-6 lg:px-8 mt-10">
+    <div class="text-center">
+      <a href="#contact" class="inline-flex items-center gap-2 px-6 py-3 bg-[var(--primary-color)] text-white font-medium rounded-md hover:bg-[var(--primary-button-hover-bg-color)] transition-colors">
+        Request a Quote
+      </a>
+    </div>
+  </div>
+</section>
+<section id="pricing" class="code-section relative overflow-hidden py-16 lg:py-20" style="background: linear-gradient(180deg, #2B5E3A 0%, #234D30 100%);">
+  <!-- Subtle organic texture overlay -->
+  <div class="absolute inset-0 opacity-[0.04]" style="background-image: url('data:image/svg+xml,%3Csvg viewBox=%220 0 400 400%22 xmlns=%22http://www.w3.org/2000/svg%22%3E%3Cfilter id=%22noiseFilter%22%3E%3CfeTurbulence type=%22fractalNoise%22 baseFrequency=%220.8%22 numOctaves=%224%22 stitchTiles=%22stitch%22/%3E%3C/filter%3E%3Crect width=%22100%25%22 height=%22100%25%22 filter=%22url(%23noiseFilter)%22/%3E%3C/svg%3E');"></div>
+
+  <div class="max-w-7xl mx-auto px-6 lg:px-8 relative z-10">
+    <!-- Section Header -->
+    <div class="max-w-2xl mx-auto text-center mb-12">
+      <h2 class="font-[var(--font-family-heading)] text-3xl lg:text-4xl font-semibold text-white mb-4">
+        Pricing
+      </h2>
+      <p class="text-lg text-white/75">
+        Simple, transparent pricing. All services billed at $60/hour with a 1-hour minimum.
+      </p>
+    </div>
+
+    <!-- Pricing Cards -->
+    <div class="grid md:grid-cols-3 gap-8 max-w-5xl mx-auto">
+      <!-- Lawn Mowing -->
+      <div class="bg-white rounded-2xl p-10 transition-all duration-300 hover:scale-[1.03] hover:shadow-[0_0_40px_rgba(43,94,58,0.35)] border-2 border-transparent cursor-pointer">
+        <div class="w-14 h-14 bg-[#D4E2D7] rounded-xl flex items-center justify-center mb-6">
+          <i class="fa-solid fa-seedling text-[var(--primary-color)] text-2xl"></i>
+        </div>
+        <h3 class="text-2xl font-medium text-gray-900 mb-3">Lawn Mowing</h3>
+        <div class="flex items-baseline gap-2 mb-6">
+          <span class="text-5xl font-semibold text-[var(--primary-color)]">$60</span>
+          <span class="text-gray-500 text-lg">/hour</span>
+        </div>
+        <ul class="space-y-3 mb-8">
+          <li class="flex items-center gap-3 text-gray-600">
+            <i class="fa-solid fa-check text-[var(--primary-color)]"></i>
+            1 hour minimum charge
+          </li>
+          <li class="flex items-center gap-3 text-gray-600">
+            <i class="fa-solid fa-check text-[var(--primary-color)]"></i>
+            15-min increments after 1hr
+          </li>
+          <li class="flex items-center gap-3 text-gray-600">
+            <i class="fa-solid fa-check text-[var(--primary-color)]"></i>
+            Debris cleanup included
+          </li>
+        </ul>
+        <a href="#contact" class="block w-full py-3.5 text-center bg-[var(--primary-color)] text-white font-medium rounded-lg hover:bg-[var(--primary-button-hover-bg-color)] transition-colors">
+          Get Quote
+        </a>
+      </div>
+
+      <!-- Edging -->
+      <div class="bg-white rounded-2xl p-10 transition-all duration-300 hover:scale-[1.03] hover:shadow-[0_0_40px_rgba(43,94,58,0.35)] border-2 border-transparent cursor-pointer">
+        <div class="w-14 h-14 bg-[#D4E2D7] rounded-xl flex items-center justify-center mb-6">
+          <i class="fa-solid fa-ruler-combined text-[var(--primary-color)] text-2xl"></i>
+        </div>
+        <h3 class="text-2xl font-medium text-gray-900 mb-3">Edging</h3>
+        <div class="flex items-baseline gap-2 mb-6">
+          <span class="text-5xl font-semibold text-[var(--primary-color)]">$60</span>
+          <span class="text-gray-500 text-lg">/hour</span>
+        </div>
+        <ul class="space-y-3 mb-8">
+          <li class="flex items-center gap-3 text-gray-600">
+            <i class="fa-solid fa-check text-[var(--primary-color)]"></i>
+            1 hour minimum charge
+          </li>
+          <li class="flex items-center gap-3 text-gray-600">
+            <i class="fa-solid fa-check text-[var(--primary-color)]"></i>
+            15-min increments after 1hr
+          </li>
+          <li class="flex items-center gap-3 text-gray-600">
+            <i class="fa-solid fa-check text-[var(--primary-color)]"></i>
+            Clean, precise results
+          </li>
+        </ul>
+        <a href="#contact" class="block w-full py-3.5 text-center bg-[var(--primary-color)] text-white font-medium rounded-lg hover:bg-[var(--primary-button-hover-bg-color)] transition-colors">
+          Get Quote
+        </a>
+      </div>
+
+      <!-- Trimming -->
+      <div class="bg-white rounded-2xl p-10 transition-all duration-300 hover:scale-[1.03] hover:shadow-[0_0_40px_rgba(43,94,58,0.35)] border-2 border-transparent cursor-pointer">
+        <div class="w-14 h-14 bg-[#D4E2D7] rounded-xl flex items-center justify-center mb-6">
+          <i class="fa-solid fa-scissors text-[var(--primary-color)] text-2xl"></i>
+        </div>
+        <h3 class="text-2xl font-medium text-gray-900 mb-3">Trimming</h3>
+        <div class="flex items-baseline gap-2 mb-6">
+          <span class="text-5xl font-semibold text-[var(--primary-color)]">$60</span>
+          <span class="text-gray-500 text-lg">/hour</span>
+        </div>
+        <ul class="space-y-3 mb-8">
+          <li class="flex items-center gap-3 text-gray-600">
+            <i class="fa-solid fa-check text-[var(--primary-color)]"></i>
+            1 hour minimum charge
+          </li>
+          <li class="flex items-center gap-3 text-gray-600">
+            <i class="fa-solid fa-check text-[var(--primary-color)]"></i>
+            15-min increments after 1hr
+          </li>
+          <li class="flex items-center gap-3 text-gray-600">
+            <i class="fa-solid fa-check text-[var(--primary-color)]"></i>
+            Expert precision work
+          </li>
+        </ul>
+        <a href="#contact" class="block w-full py-3.5 text-center bg-[var(--primary-color)] text-white font-medium rounded-lg hover:bg-[var(--primary-button-hover-bg-color)] transition-colors">
+          Get Quote
+        </a>
+      </div>
+    </div>
+
+    <!-- Note -->
+    <div class="mt-10 text-center">
+      <p class="text-white/75 text-sm">
+        Custom quotes available for larger properties, seasonal clean-ups, and maintenance plans.
+        <a href="#contact" class="text-white font-medium hover:underline">Contact us</a> for details.
+      </p>
+    </div>
+  </div>
+</section>
+<section id="reviews" class="code-section py-16 lg:py-20" style="background: linear-gradient(180deg, #0F0F0F 0%, #111611 100%);">
+  <div class="max-w-7xl mx-auto px-6 lg:px-8">
+    <!-- Section Header -->
+    <div class="max-w-2xl mx-auto text-center mb-12">
+      <h2 class="font-[var(--font-family-heading)] text-3xl lg:text-4xl font-semibold text-white mb-4">
+        What Our Clients Say
+      </h2>
+      <p class="text-lg text-gray-500">
+        Trusted by homeowners across Whitby and Durham Region.
+      </p>
+    </div>
+
+    <!-- Review Card -->
+    <div class="max-w-2xl mx-auto">
+      <div class="bg-[#181C18] rounded-xl p-8 text-center border border-[#2A2F2A]">
+        <!-- Rating -->
+        <div class="flex items-center justify-center gap-2 mb-6">
+          <div class="flex">
+            <i class="fa-solid fa-star text-[var(--accent-color)]"></i>
+            <i class="fa-solid fa-star text-[var(--accent-color)]"></i>
+            <i class="fa-solid fa-star text-[var(--accent-color)]"></i>
+            <i class="fa-solid fa-star text-[var(--accent-color)]"></i>
+            <i class="fa-solid fa-star text-[var(--accent-color)]"></i>
+          </div>
+          <span class="text-lg font-medium text-white">5.0</span>
+        </div>
+
+        <!-- Quote -->
+        <p class="text-lg text-gray-400 leading-relaxed mb-6">
+          "Green Thumb takes pride in honest work and delivering exactly what they promise; no shortcuts, no surprises. The lawn has never looked better, and they always show up on time."
+        </p>
+
+        <!-- Customer -->
+        <div class="text-sm text-gray-500">
+          Local Homeowner — Whitby, Ontario
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="contact" class="code-section relative overflow-hidden py-16 lg:py-20 border-t border-[#1F251F]" style="background: linear-gradient(180deg, #0F0F0F 0%, #131A13 50%, #0F0F0F 100%);">
+  <!-- Subtle organic texture overlay -->
+  <div class="absolute inset-0 opacity-[0.03]" style="background-image: url('data:image/svg+xml,%3Csvg viewBox=%220 0 400 400%22 xmlns=%22http://www.w3.org/2000/svg%22%3E%3Cfilter id=%22noiseFilter%22%3E%3CfeTurbulence type=%22fractalNoise%22 baseFrequency=%220.9%22 numOctaves=%224%22 stitchTiles=%22stitch%22/%3E%3C/filter%3E%3Crect width=%22100%25%22 height=%22100%25%22 filter=%22url(%23noiseFilter)%22/%3E%3C/svg%3E');"></div>
+
+  <div class="max-w-7xl mx-auto px-6 lg:px-8 relative z-10">
+    <!-- Content -->
+    <div class="grid lg:grid-cols-2 gap-12 items-center">
+      <!-- Left -->
+      <div>
+        <h2 class="font-[var(--font-family-heading)] text-3xl lg:text-4xl font-semibold text-white mb-4">
+          Ready to Get Started?
+        </h2>
+        <p class="text-xl text-gray-500 mb-8">
+          Get a free quote for your lawn care needs. We serve Whitby, Durham Region, and nearby GTA areas.
+        </p>
+
+        <!-- Contact Info -->
+        <div class="space-y-5">
+          <a href="tel:9059247336" class="flex items-center gap-4 text-white hover:text-[var(--accent-color)] transition-colors">
+            <div class="w-12 h-12 bg-[var(--primary-color)] rounded-full flex items-center justify-center">
+              <i class="fa-solid fa-phone"></i>
+            </div>
+            <div>
+              <div class="text-sm text-gray-500">Call us</div>
+              <div class="text-lg font-medium">(905) 924-7336</div>
+            </div>
+          </a>
+
+          <a href="mailto:GTGROUNDSKEEP@GMAIL.COM" class="flex items-center gap-4 text-white hover:text-[var(--accent-color)] transition-colors">
+            <div class="w-12 h-12 bg-[var(--primary-color)] rounded-full flex items-center justify-center">
+              <i class="fa-solid fa-envelope"></i>
+            </div>
+            <div>
+              <div class="text-sm text-gray-500">Email us</div>
+              <div class="text-lg font-medium">GTGROUNDSKEEP@GMAIL.COM</div>
+            </div>
+          </a>
+
+          <div class="flex items-center gap-4 text-white">
+            <div class="w-12 h-12 bg-[var(--primary-color)] rounded-full flex items-center justify-center">
+              <i class="fa-solid fa-location-dot"></i>
+            </div>
+            <div>
+              <div class="text-sm text-gray-500">Service area</div>
+              <div class="text-lg font-medium">Whitby &amp; Durham Region</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right - CTA -->
+      <div class="flex flex-col sm:flex-row lg:flex-col gap-4">
+        <a href="#contact" class="flex-1 inline-flex items-center justify-center gap-2 px-6 py-4 bg-[var(--primary-color)] text-white font-medium rounded-md hover:bg-[var(--primary-button-hover-bg-color)] transition-colors">
+          Get Free Quote
+        </a>
+        <a href="tel:9059247336" class="flex-1 inline-flex items-center justify-center gap-2 px-6 py-4 bg-transparent text-white font-medium rounded-md border border-[#2A2F2A] hover:border-[var(--primary-color)] hover:bg-white/[0.03] transition-colors">
+          <i class="fa-solid fa-phone"></i>
+          Call Now
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+<footer id="global-footer" class="code-section" style="background: linear-gradient(180deg, #0A0A0A 0%, #0F0F0F 100%);">
+  <div class="max-w-7xl mx-auto px-6 lg:px-8 py-12 lg:py-14">
+    <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8 lg:gap-10">
+      <!-- Logo & About -->
+      <div class="lg:col-span-1">
+        <a href="#hero" class="inline-block mb-4" data-logo="">
+          <img src="https://assets.ls-assets.com/uploads/f51b5ff3-5db7-45a3-901e-45fbb9c9408e/dd15c7d3-c551-4bce-bf2b-d583d0507ced.webp?w=480" alt="Green Thumb Groundskeeping logo" class="h-16 lg:h-20 w-auto">
+        </a>
+        <p class="text-gray-500 text-sm mb-4">
+          Professional lawn care and property maintenance in Whitby and Durham Region.
+        </p>
+        <div class="flex items-center gap-2">
+          <div class="flex">
+            <i class="fa-solid fa-star text-[var(--accent-color)] text-xs"></i>
+            <i class="fa-solid fa-star text-[var(--accent-color)] text-xs"></i>
+            <i class="fa-solid fa-star text-[var(--accent-color)] text-xs"></i>
+            <i class="fa-solid fa-star text-[var(--accent-color)] text-xs"></i>
+            <i class="fa-solid fa-star text-[var(--accent-color)] text-xs"></i>
+          </div>
+          <span class="text-gray-500 text-sm">5.0 Rating</span>
+        </div>
+      </div>
+
+      <!-- Quick Links -->
+      <div>
+        <h4 class="text-white font-medium mb-4">Quick Links</h4>
+        <ul class="space-y-2">
+          <li><a href="#hero" class="text-gray-500 hover:text-white text-sm transition-colors">Home</a></li>
+          <li><a href="#services" class="text-gray-500 hover:text-white text-sm transition-colors">Services</a></li>
+          <li><a href="#pricing" class="text-gray-500 hover:text-white text-sm transition-colors">Pricing</a></li>
+          <li><a href="#reviews" class="text-gray-500 hover:text-white text-sm transition-colors">Reviews</a></li>
+          <li><a href="#services" class="text-gray-500 hover:text-white text-sm transition-colors">Gallery</a></li>
+          <li><a href="#contact" class="text-gray-500 hover:text-white text-sm transition-colors">Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- Services -->
+      <div>
+        <h4 class="text-white font-medium mb-4">Services</h4>
+        <ul class="space-y-2">
+          <li><a href="#services" class="text-gray-500 hover:text-white text-sm transition-colors">Lawn Maintenance</a></li>
+          <li><a href="#services" class="text-gray-500 hover:text-white text-sm transition-colors">Edging &amp; Trimming</a></li>
+          <li><a href="#services" class="text-gray-500 hover:text-white text-sm transition-colors">Hedge &amp; Tree Trimming</a></li>
+          <li><a href="#services" class="text-gray-500 hover:text-white text-sm transition-colors">Seasonal Clean-Ups</a></li>
+          <li><a href="#services" class="text-gray-500 hover:text-white text-sm transition-colors">Pressure Washing</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact Info -->
+      <div>
+        <h4 class="text-white font-medium mb-4">Contact</h4>
+        <ul class="space-y-3">
+          <li>
+            <a href="tel:9059247336" class="flex items-center gap-2 text-gray-500 hover:text-white text-sm transition-colors">
+              <i class="fa-solid fa-phone text-[var(--primary-color)] w-4"></i>
+              (905) 924-7336
+            </a>
+          </li>
+          <li>
+            <a href="mailto:GTGROUNDSKEEP@GMAIL.COM" class="flex items-center gap-2 text-gray-500 hover:text-white text-sm transition-colors">
+              <i class="fa-solid fa-envelope text-[var(--primary-color)] w-4"></i>
+              GTGROUNDSKEEP@GMAIL.COM
+            </a>
+          </li>
+          <li class="flex items-center gap-2 text-gray-500 text-sm">
+            <i class="fa-solid fa-location-dot text-[var(--primary-color)] w-4"></i>
+            Whitby, Durham Region
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Bottom Bar -->
+    <div class="border-t border-[#1A1A1A] mt-10 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+      <p class="text-gray-600 text-sm">
+        © 2026 Green Thumb Groundskeeping &amp; Property Services
+      </p>
+      <a href="#contact" class="inline-flex items-center gap-2 px-4 py-2 bg-[var(--primary-color)] text-white text-sm font-medium rounded-md hover:bg-[var(--primary-button-hover-bg-color)] transition-colors">
+        Get Free Quote
+      </a>
+    </div>
+  </div>
+</footer>
+
+<script src="index.js"></script>
+</body>
+</html>
